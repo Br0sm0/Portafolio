@@ -528,7 +528,7 @@ body.cambiando-idioma{
     }
     .hero{
         flex-direction: column;
-        padding-top: 60px;
+        padding-top: 80px;
         justify-content: center;
         align-items: center;
         gap: 19px;
@@ -536,6 +536,8 @@ body.cambiando-idioma{
 
     .contenedor_img_hero{
         border-radius: 10px;
+        height: auto;
+        width: 100%;
     }
     .img_hero{
         width: 100%;
@@ -560,6 +562,7 @@ body.cambiando-idioma{
         width: 90%;
     }
 }
+
 
 
 
