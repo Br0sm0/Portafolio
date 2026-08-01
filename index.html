@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="logo_blanco_sin_fondo.png">
+    <link rel="stylesheet" href="portafolio.css">
+    <title>Brosmo | Portafolio</title> 
+</head>
+<body>
+
+    <canvas id="Background"></canvas>
+
+    <nav>
+        <div class="conte_logo">
+            <img id="logo" src="logo_negro_sin_fondo.png" alt="Brosmo_Logo" class="logo_nav">
+        </div>
+        <div class="butons_nav">
+            <button id="btn_idiom" class="btn_idiom btn_nav"><img id="idioma_img" src="idioma-tema claro.png" alt="boton_idiomas" class="btn_nav_img"></button>
+            <button id="btnTema" class="btn_tema btn_nav"><img id="tema_img" src="tema oscuro.png" alt="boton_temaclaro" class="btn_nav_img"></button>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        
+        <div class="conte_hero"> 
+            <h1 data-i18n="hero_title">Soy Brosmo Ingeniero y Desarrollador Web.</h1>
+            <p data-i18n="hero_text">Hola, soy Braian (Brosmo). Desarrollador web y estudiante de Ingeniería Electrónica. Me especializo en crear páginas web interactivas y elegantes, adaptadas a cualquier tipo de e-commerce o nicho de mercado. Actualmente, estoy incursionando en herramientas de Machine Learning para llevar mis proyectos de desarrollo web al siguiente nivel.</p>
+        </div>
+        <div class="contenedor_img_hero">
+            <img src="Perfil_hero.png" alt="mi_perfil" class="img_hero">
+        </div>
+
+    </section>
+
+    <section class="proyectos" id="proyectos">
+        <h1 data-i18n="projects_title">Mis Proyectos</h1>
+        <div class="Contenedor_Proyectos">
+            <a href="https://br0sm0.github.io/Quetzal_andin/" class="tarjeta_proyecto">
+                <div class="conte_img_proyect">
+                    <img src="quetzal_andino.png" alt="Proyecto Quetzal Andino" class="img_proyect">
+                </div>
+                <div class="conte_tarjeta">
+                    <h2 data-i18n="project1_title">Quetzal Andino</h2>
+                    <p data-i18n="project1_text">Desarrollo de sitio web corporativo con diseño responsivo, menú interactivo y optimización de rendimiento para marca gastronómica.</p>
+
+                    <div class="codigos">
+                        <span>HTML</span> · <span>CSS</span> · <span>JavaScript</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+    </section>
+
+    <section class="lenguajes_de_programacion" id="lenguajes_de_programacion">
+        <h1 data-i18n="skills_title">Lenguajes que domino</h1>
+        <div class="Contenedor_idiomas">
+            <div class="tarjeta_idiomas">
+                <div class="conte_img_idiom">
+                    <img src="python.png" alt="logo_python" class="img_idioms">
+                </div>
+                <div class="conte_tarjeta">
+                    <h2 data-i18n="python_title">Python Development</h2>
+                    <p data-i18n="python_text">Desarrollo soluciones backend y herramientas de automatización utilizando Python. Me enfoco en construir sistemas funcionales que conecten la lógica de datos con experiencias web dinámicas.</p>
+                </div>
+            </div>
+            <div class="tarjeta_idiomas">
+                <div class="conte_img_idiom">
+                    <img src="HTML.png" alt="logo|_html" class="img_idioms">
+                </div>
+                <div class="conte_tarjeta">
+                    <h2 data-i18n="html_title">Estructura Web (HTML5)</h2>
+                    <p data-i18n="html_text">Considero el HTML como la base fundamental de cualquier proyecto digital. Me especializo en crear estructuras semánticas, accesibles y optimizadas, asegurando que el código sea fácil de leer tanto para los navegadores como para los motores de búsqueda (SEO).</p>
+                </div>
+            </div>
+            <div class="tarjeta_idiomas">
+                <div class="conte_img_idiom">
+                    <img src="css.png" alt="logo_css" class="img_idioms">
+                </div>
+                <div class="conte_tarjeta">
+                    <h2 data-i18n="css_title">Estilos y Diseño Web (CSS3)</h2>
+                    <p data-i18n="css_text">El diseño es donde la funcionalidad cobra vida. Utilizo CSS3 para dar forma a interfaces atractivas, cuidando cada detalle del diseño responsivo y la interactividad. Mi enfoque busca crear experiencias visuales elegantes que se adapten perfectamente a cualquier pantalla.</p>
+                </div>
+            </div>
+            <div class="tarjeta_idiomas">
+                <div class="conte_img_idiom">
+                    <img src="java-script.png" alt="logo_javascript" class="img_idioms">
+                </div>
+                <div class="conte_tarjeta">
+                    <h2 data-i18n="js_title">Interactividad y Lógica (JavaScript)</h2>
+                    <p data-i18n="js_text">JavaScript es el cerebro de mis proyectos. Me enfoco en escribir código funcional y eficiente que añade interactividad y dinamismo a la web. Desde la gestión de eventos hasta la integración de APIs, desarrollo soluciones que responden de manera inteligente a las acciones del usuario.</p>
+                </div>
+            </div>
+            <div class="tarjeta_idiomas">
+                <div class="conte_img_idiom">
+                    <img src="java.png" alt="logo_java" class="img_idioms">
+                </div>
+                <div class="conte_tarjeta">
+                    <h2 data-i18n="java_title">Lógica de Programación (Java)</h2>
+                    <p data-i18n="java_text">Utilizo Java para fortalecer mi pensamiento lógico y estructurado. Tengo una base sólida en el paradigma de la Programación Orientada a Objetos, lo que me permite diseñar soluciones modulares, organizadas y fáciles de mantener.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="formulario">
+        <h1 data-i18n="contact_title">Puedes contactar mis servicios a continuaciuon</h1>
+        <div class="contenedor_form">
+            <div class="contenido_form">
+                <div class="descripcion_form">
+                    <h2 data-i18n="contact_subtitle">Escribeme aqui.</h2>
+                    <p data-i18n="contact_text">Si necesitas una web funcional, elegante y bien estructurada, estoy disponible para escucharte. Me gusta trabajar en proyectos donde la ingeniería y el diseño web se encuentran. Déjame un mensaje y te responderé lo antes posible para ver cómo puedo ayudarte.</p>
+                </div>
+                <form class="formulario_contacto">
+                    <label for="nombre" data-i18n="label_name">Ingresa tu nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Pon tu nombre aqui.." data-i18n-placeholder="placeholder_name" required>
+
+                    <label for="correo" data-i18n="label_email">Ingresa tu correo:</label>
+                    <input type="text" id="correo" name="correo" placeholder="Pon tu correo aqui.." data-i18n-placeholder="placeholder_email" required>
+
+                    <label for="especificaciones" data-i18n="label_message">Porfavor escribe la razon por la cual deseas contatarte conmigo</label>
+                    <textarea name="especificaciones" id="especificaciones" type="text" placeholder="Describe aqui tu projecto" data-i18n-placeholder="placeholder_message"></textarea></textarea>
+                    <div class="contenedor_boton">
+                        <button type="submit" data-i18n="send_button">Enviar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="redes">
+            <a href="https://www.instagram.com/brai.an7976?igsh=MTl2NHloeXZ5bXpwdw==" class="contenedor_img_footer"><img src="instagram (1).png" alt="logo_instagram" class="img_footer"></a>
+            <a href="https://x.com/Brosmo_dev" class="contenedor_img_footer"><img src="twitter.png" alt="logo_twiter" class="img_footer"></a>
+            <a href="https://github.com/Br0sm0" class="contenedor_img_footer"><img src="github.png" alt="logo_guithub" class="img_footer"></a>
+            <a href="https://www.linkedin.com/in/brayan-fonseca-a394aa295/s" class="contenedor_img_footer"><img src="linkedin.png" alt="logo_linkedink" class="img_footer"></a>
+
+        </div>
+        <div class="legal">
+            <p data-i18n="copyright"><strong>Copyright:</strong> © 2026 Brosmo. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    
+
+    <script src="portafolio.js"></script>
+</body>
+</html>
