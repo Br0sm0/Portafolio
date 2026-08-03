@@ -52,13 +52,13 @@ const traducciones = {
     es: {
 
         hero_title: "Soy Brosmo Ingeniero y Desarrollador Web.",
-        hero_text: "Hola, soy Braian (Brosmo). Desarrollador web y estudiante de Ingeniería Electrónica. Me especializo en crear páginas web interactivas y elegantes, adaptadas a cualquier tipo de e-commerce o nicho de mercado. Actualmente, estoy incursionando en herramientas de Machine Learning para llevar mis proyectos de desarrollo web al siguiente nivel.",
+        hero_text: "Hola, soy Brayan (Brosmo). Desarrollador web y estudiante de Ingeniería Electrónica. Me especializo en crear páginas web interactivas y elegantes, adaptadas a cualquier tipo de e-commerce o nicho de mercado. Actualmente, estoy incursionando en herramientas de Machine Learning para llevar mis proyectos de desarrollo web al siguiente nivel.",
 
         projects_title: "Mis Proyectos",
         project1_title: "Quetzal Andino",
         project1_text: "Desarrollo de sitio web corporativo con diseño responsivo, menú interactivo y optimización de rendimiento para marca gastronómica.",
 
-        skills_title: "Lenguajes que domino",
+        skills_title: "Tecnologías que domino",
 
         python_title: "Python Development",
         python_text: "Desarrollo soluciones backend y herramientas de automatización utilizando Python. Me enfoco en construir sistemas funcionales que conecten la lógica de datos con experiencias web dinámicas.",
@@ -75,17 +75,17 @@ const traducciones = {
         java_title: "Lógica de Programación (Java)",
         java_text: "Utilizo Java para fortalecer mi pensamiento lógico y estructurado. Tengo una base sólida en el paradigma de la Programación Orientada a Objetos, lo que me permite diseñar soluciones modulares, organizadas y fáciles de mantener.",
 
-        contact_title: "Puedes contactar mis servicios a continuación",
+        contact_title: "¿Tienes un proyecto en mente?",
         contact_subtitle: "Escríbeme aquí.",
         contact_text: "Si necesitas una web funcional, elegante y bien estructurada, estoy disponible para escucharte. Me gusta trabajar en proyectos donde la ingeniería y el diseño web se encuentran. Déjame un mensaje y te responderé lo antes posible para ver cómo puedo ayudarte.",
 
         label_name: "Ingresa tu nombre:",
         label_email: "Ingresa tu correo:",
-        label_message: "Por favor escribe la razón por la cual deseas contactarte conmigo",
+        label_message: "Por favor, escribe la razón por la cual deseas contactarte conmigo.",
 
         placeholder_name: "Pon tu nombre aquí...",
         placeholder_email: "Pon tu correo aquí...",
-        placeholder_message: "Describe aquí tu proyecto",
+        placeholder_message: "Describe aquí tu proyecto...",
 
         send_button: "Enviar",
 
